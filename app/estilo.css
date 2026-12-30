@@ -134,7 +134,7 @@ main:has(.previa) #relatorios{display:none}
   .dupla{grid-template-columns:1fr 1fr;gap:4rem}.bloco{padding-block:6rem}.noite{padding-block:6rem}
 }
 @media(max-width:759px){.heroi~* .bloco>.botao,.bloco>.botao,.fecho>.botao{width:100%}}
-@media(max-width:479px){.barra nav{gap:.9rem;font-size:1rem}.logo{font-size:1rem;gap:.4rem}.logo svg{width:32px;height:23px}}
-@media(max-width:359px){.barra{gap:.4rem}.barra nav{gap:.5rem;font-size:.95rem}.logo{font-size:.95rem;letter-spacing:-.02em}.logo svg{width:28px}.palco .placa{font-size:2.3rem}}
+@media(max-width:479px){.barra nav{gap:.9rem;font-size:1rem}.logo{font-size:1rem;gap:.4rem}.logo svg{width:43px;height:25px}}
+@media(max-width:359px){.barra{gap:.4rem}.barra nav{gap:.5rem;font-size:.95rem}.logo{font-size:.95rem;letter-spacing:-.02em}.logo svg{width:34px;height:20px}.palco .placa{font-size:2.3rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .perguntas{gap:0}
